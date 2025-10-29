@@ -119,7 +119,7 @@ graphbin/
 
 ## 🏆 Credits
 
-Developed by **Saurabh Shinde**
+Developed by **Harsh Agnani**
 For **Smart India Hackathon 2025**
 
 ---
